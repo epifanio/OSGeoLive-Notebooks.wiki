@@ -11,7 +11,25 @@ This page is to track the review of the **Open Source Geospatial Notebooks** dev
    - you can address a specific issue or mention an username
 
    e.g:
-   - [ ] Notebook X **formatting**, @mentions, #1234 refs
+
+---
+### Topic Layout
+
+* [ ] Access to Geospatial data
+    - [ ] Introduction
+    - [x] GDAL-OGR Quickstart - bash 
+          - **status** ready 
+          - **reviewer:** [@epifanio](https://github.com/epifanio) 
+          - **PR:** [#1234]()
+    - [ ] GDAL-OGR with Python 
+          - **status** in review 
+          - **reviewer:** [@epifanio](https://github.com/epifanio) 
+          - **PR:** [#1235]()
+    - [ ] OSSIM Quickstart
+
+
+----
+
 
 5. Once the Issue/PR is resolved, a mark in the relative checkbox will be added.
 
