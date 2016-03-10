@@ -1,5 +1,13 @@
-Welcome to the OSGeoLive-Notebooks wiki!
+This page is to track the review of the Open Source Geospatial Notebooks initially developed during the OSGeo - OSGeo-Live Google Summer of Code - 2015.
 
+**how to use this page:**
+
+1. Chose one of the available notebook
+2. Start the review process
+3. Open an Issue/PR for the notebook you chose
+4. Continue the revie on the relative issue 
+   (a link to reference that issue will be added to the relative notebook list below) 
+5. Once the Issue/PR is resolved, a mark in the relative checkbox will be added.
 
 Notebooks Review:
 
