@@ -1,8 +1,9 @@
-This page is to track the review of the **Open Source Geospatial Notebooks** initially developed during the OSGeo - OSGeo-Live Google Summer of Code - 2015.
+This page is to track the review of the **Open Source Geospatial Notebooks** developed during the OSGeo - OSGeo-Live Google Summer of Code - 2015.
 
 *how to use this page:*
 
-1. Choose one of the available notebook
+0. Fork this repository
+1. Choose one of the available notebooks
 2. Start the review process
 3. Open an Issue/PR for the notebook you chose
 4. Continue the review on the relative issue 
@@ -13,6 +14,9 @@ This page is to track the review of the **Open Source Geospatial Notebooks** ini
    - [ ] Notebook X **formatting**, @mentions, #1234 refs
 
 5. Once the Issue/PR is resolved, a mark in the relative checkbox will be added.
+
+**Note:**There are notebooks marked as "placeholder". If you are familiar with the argument proposed
+feel free to start a new notebook and submit a PR and tt will be added to the review process.
 
 Notebooks Review:
 
@@ -35,27 +39,27 @@ Notebooks Review:
 
 * [ ] Map Algebra
     - [ ] Introduction
-    - [ ] Processing raster data as numerical array - placeholder
-    - [ ] General statistics - filtering - masked-array - placeholder
+    - [ ] Processing raster data as numerical array - *placeholder*
+    - [ ] General statistics - filtering - masked-array - *placeholder*
 
 * [ ] Geoprocessing with Vectors
     - [ ] Introduction
-    - [ ] Basic Vector operations - placeholder
-    - [ ] Intro to SQL - placeholder
+    - [ ] Basic Vector operations - *placeholder*
+    - [ ] Intro to SQL - *placeholder*
     - [ ] Intro to Postgis
 
 * [ ] Introduction to GRASS GIS
     - [ ] Introduction
     - [ ] GRASS working environment
     - [ ] Map display
-    - [ ] Raster operation - placeholder
-    - [ ] Vector operation - placeholder
-    - [ ] Image processing - placeholder
+    - [ ] Raster operation - *placeholder*
+    - [ ] Vector operation - *placeholder*
+    - [ ] Image processing - *placeholder*
 
 * [ ] Access to web based resources
     - [ ] Introduction
-    - [ ] OWSlib to access web-based resource susing OGC web standards - placeholder
-    - [ ] Example access and processing NETCDF dataset - placeholder
+    - [ ] OWSlib to access web-based resource susing OGC web standards - *placeholder*
+    - [ ] Example access and processing NETCDF dataset - *placeholder*
 
 * [ ] Simple web-gis products
     - [ ] Introduction
@@ -65,8 +69,8 @@ Notebooks Review:
         * [ ] CesiumWidget Example KML
         * [ ] CesiumWidget Example with CZML library
         * [ ] CesiumWidget Interact-Example
-    - [ ] OpenLayers - placeholder
-    - [ ] Leaflet - placeholder
+    - [ ] OpenLayers - *placeholder*
+    - [ ] Leaflet - *placeholder*
 
 * [ ] Intro to geostatistic
-    - [ ] Combined use of R, GRASS and Python - placeholder
+    - [ ] Combined use of R, GRASS and Python - *placeholder*
