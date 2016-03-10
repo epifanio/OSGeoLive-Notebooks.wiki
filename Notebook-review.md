@@ -10,7 +10,7 @@ This page is to track the review of the **Open Source Geospatial Notebooks** ini
    - you can address a specific issue or mention an username
 
    e.g:
-        * [ ] notetebook X @mentions, #1234 refs
+   - [ ] Notebook X **formatting**, @mentions, #1234 refs
 
 5. Once the Issue/PR is resolved, a mark in the relative checkbox will be added.
 
