@@ -31,7 +31,7 @@ This page is to track the review of the **Open Source Geospatial Notebooks** dev
 ----
 
 
-5. Once the Issue/PR is resolved, a mark in the relative checkbox will be added.
+Once the Issue/PR is resolved, a mark in the relative checkbox will be added, with the reviewer and the relative PR (see example above).
 
 **Note:**There are notebooks marked as "placeholder". If you are familiar with the argument proposed
 feel free to start a new notebook and submit a PR and tt will be added to the review process.
